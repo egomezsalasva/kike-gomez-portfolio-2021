@@ -209,7 +209,7 @@ const TopFold: FunctionComponent<any> = ({
             </div>
           </div>
           <div className="description" ref={descriptionRefProp}>
-            Front-end Developer
+            Software Developer
             <br />
             Digital Designer
             <br />
@@ -228,7 +228,7 @@ const TopFold: FunctionComponent<any> = ({
 
       <MobileContent>
         <div className="description" ref={descriptionMobileRefProp}>
-          Front-end Developer
+          Software Developer
           <br />
           Digital Designer
           <br />
