@@ -2,14 +2,21 @@ import { useRef, useEffect, FunctionComponent } from "react";
 import { TopIntroStyle, BottomIntroStyle } from "./@styles";
 import { preloaderAnimation } from "./@animation";
 
-const Preloader: FunctionComponent<any> = ({
+type Props = {
+  introTopBlockRefProp: (element: HTMLDivElement | null) => void;
+  introTopLoadingBarRefProp: (element: HTMLDivElement | null) => void;
+  introBottomBlockRefProp: (element: HTMLDivElement | null) => void;
+  introBottomLoadingBarRefProp: (element: HTMLDivElement | null) => void;
+};
+
+const Preloader: FunctionComponent<Props> = ({
   introTopBlockRefProp,
   introTopLoadingBarRefProp,
   introBottomBlockRefProp,
   introBottomLoadingBarRefProp,
 }) => {
-  let introTopNumberRef: any = useRef(null);
-  let introBottomNumberRef: any = useRef(null);
+  let introTopNumberRef: HTMLDivElement | null = null;
+  let introBottomNumberRef: HTMLDivElement | null = null;
 
   useEffect(() => {
     preloaderAnimation(introTopNumberRef, introBottomNumberRef);
@@ -48,6 +55,4 @@ const Preloader: FunctionComponent<any> = ({
     </>
   );
 };
-//
-
 export default Preloader;

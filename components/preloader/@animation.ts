@@ -4,14 +4,11 @@ import { TextPlugin } from "gsap/dist/TextPlugin";
 gsap.registerPlugin(TextPlugin);
 
 export const preloaderAnimation = (
-  introTopNumberRef: any,
-  introBottomNumberRef: any,
+  introTopNumberRef: HTMLDivElement | null,
+  introBottomNumberRef: HTMLDivElement | null,
 ) => {
-  //Timeline Init
   const percentageTl = gsap.timeline();
-  //Variables
   const initialLoadPerCentSecs = 0.03;
-  //Percentage Timeline
   percentageTl
     .to(introBottomNumberRef, {
       duration: initialLoadPerCentSecs,

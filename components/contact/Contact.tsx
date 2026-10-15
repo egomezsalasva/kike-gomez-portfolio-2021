@@ -1,18 +1,12 @@
-import { useRef } from "react";
 import ContactContent from "./ContactContent";
 import { clipboardAnimation } from "./@animations";
 import { DesktopStyle, MobileStyle } from "./@styles";
-//import copyClipImg from '../public/copyClip.svg'
 
 const Contact = () => {
-  //TODO:REFACTOR RENDER IMAGE POROPERLY
-
-  //TODO COLOR TOGGLE COPY CLIPBOARD ICON
-
-  let clipRef: any = useRef();
-  let clipConfirmRef: any = useRef();
-  let clipMobileRef: any = useRef();
-  let clipConfirmMobileRef: any = useRef();
+  let clipRef: HTMLDivElement | null = null;
+  let clipConfirmRef: HTMLDivElement | null = null;
+  let clipMobileRef: HTMLDivElement | null = null;
+  let clipConfirmMobileRef: HTMLDivElement | null = null;
 
   const copyToClipboard = () => {
     navigator.clipboard.writeText("egomezsalasva@gmail.com");
@@ -26,10 +20,10 @@ const Contact = () => {
             clipboardAnimation(clipRef, clipConfirmRef).play();
             copyToClipboard();
           }}
-          clipRef={(el: any) => {
+          clipRef={(el: HTMLDivElement | null) => {
             clipRef = el;
           }}
-          clipConfirmRef={(el: any) => {
+          clipConfirmRef={(el: HTMLDivElement | null) => {
             clipConfirmRef = el;
           }}
         />
@@ -41,10 +35,10 @@ const Contact = () => {
             clipboardAnimation(clipMobileRef, clipConfirmMobileRef).play();
             copyToClipboard();
           }}
-          clipRef={(el: any) => {
+          clipRef={(el: HTMLDivElement | null) => {
             clipMobileRef = el;
           }}
-          clipConfirmRef={(el: any) => {
+          clipConfirmRef={(el: HTMLDivElement | null) => {
             clipConfirmMobileRef = el;
           }}
         />

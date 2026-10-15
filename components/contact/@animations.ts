@@ -1,5 +1,8 @@
 import { gsap } from "gsap";
-export const clipboardAnimation = (clipRef: any, clipConfirmRef: any) => {
+export const clipboardAnimation = (
+  clipRef: HTMLDivElement | null,
+  clipConfirmRef: HTMLDivElement | null,
+) => {
   let tl = gsap.timeline({ paused: true });
   tl.to(
     clipRef,

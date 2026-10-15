@@ -21,9 +21,6 @@ export const ThemeContextProvider = ({ children }) => {
     </ThemeContext.Provider>
   );
 };
-
-//export const ThemeCtxConsumer = ThemeContext.Consumer
-
 export function useThemeContext() {
   return useContext(ThemeContext);
 }

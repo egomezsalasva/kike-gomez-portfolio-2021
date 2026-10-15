@@ -9,14 +9,12 @@ export const blockInfoAnim = (
   if (!ref.current) return;
 
   if (readMoreActive) {
-    // First set: Get the natural height
     gsap.set(ref.current, {
       height: "auto",
       visibility: "hidden",
       display: "block",
     });
     const height = ref.current.offsetHeight;
-    // Second set: Prepare for animation
     gsap.set(ref.current, {
       height: 0,
       visibility: "visible",

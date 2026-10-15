@@ -1,7 +1,8 @@
+import type { AppProps } from "next/app";
 import "../styles/globals.css";
 import { ThemeContextProvider } from "../contexts/themeContext";
 
-function MyApp({ Component, pageProps }) {
+function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
       <ThemeContextProvider>

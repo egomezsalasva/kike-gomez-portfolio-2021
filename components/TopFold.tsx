@@ -1,16 +1,11 @@
-// IMPORTS
-//-Modules
 import styled from "styled-components";
-//-Styles
 import {
   brandingColors,
   brandingFonts,
   breakingPoints,
 } from "../styles/customStyles";
 import { FunctionComponent } from "react";
-//
 
-// STYLES
 const StyleContainer = styled.div`
   height: 100vh;
 
@@ -188,10 +183,17 @@ const MobileContent = styled.div`
     }
   }
 `;
-//
 
-//MAIN COMPONENT
-const TopFold: FunctionComponent<any> = ({
+type Props = {
+  nameRefProp: (element: HTMLDivElement | null) => void;
+  descriptionRefProp: (element: HTMLDivElement | null) => void;
+  surnameRefProp: (element: HTMLDivElement | null) => void;
+  nameMobileRefProp: (element: HTMLDivElement | null) => void;
+  descriptionMobileRefProp: (element: HTMLDivElement | null) => void;
+  surnameMobileRefProp: (element: HTMLDivElement | null) => void;
+};
+
+const TopFold: FunctionComponent<Props> = ({
   nameRefProp,
   descriptionRefProp,
   surnameRefProp,
@@ -255,5 +257,4 @@ const TopFold: FunctionComponent<any> = ({
     </StyleContainer>
   );
 };
-//
 export default TopFold;

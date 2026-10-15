@@ -1,12 +1,7 @@
-// IMPORTS
-//-Modules
 import styled from "styled-components";
-//-Styles
 import { brandingColors, breakingPoints } from "../styles/customStyles";
 import { FunctionComponent } from "react";
-//
 
-// STYLES
 const StyleContainer = styled.div`
   .themeButtonShadow {
     width: 24px;
@@ -45,10 +40,14 @@ const StyleContainer = styled.div`
     }
   }
 `;
-//
 
-//MAIN COMPONENT
-const ThemeButton: FunctionComponent<any> = ({
+type Props = {
+  themeButtonRefProp: (element: HTMLDivElement | null) => void;
+  themeButtonMobileRefProp?: (element: HTMLDivElement | null) => void;
+  toggleClickProp: () => void;
+};
+
+const ThemeButton: FunctionComponent<Props> = ({
   themeButtonRefProp,
   toggleClickProp,
 }) => {
@@ -63,6 +62,5 @@ const ThemeButton: FunctionComponent<any> = ({
     </StyleContainer>
   );
 };
-//
 
 export default ThemeButton;

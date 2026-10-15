@@ -1,24 +1,16 @@
-// IMPORTS
-//-Modules
 import Head from "next/head";
 import { useRef, useEffect } from "react";
 import styled from "styled-components";
 import { gsap } from "gsap";
-//-Components
 import Preloader from "../components/preloader/Preloader";
 import ThemeButton from "../components/ThemeButton";
 import TopFold from "../components/TopFold";
 import Work from "../components/work/Work";
 import Contact from "../components/contact/Contact";
-//-Styles
 import { createGlobalStyle, ThemeProvider } from "styled-components";
 import { breakingPoints } from "../styles/customStyles";
 import { brandingColors } from "../styles/customStyles";
-//-Contexts
 import { useThemeContext } from "../contexts/themeContext";
-//
-
-// STYLES
 
 const GlobalStyle = createGlobalStyle`
     body {
@@ -37,46 +29,25 @@ const Container = styled.div`
   }
 `;
 
-//
-
-//MAIN COMPONENT
 export default function Home() {
-  //TODO: REFACTOR MAKE FONTS DYNAMIC ON CUSTOMSTYLES.JS
+  let introTopBlockRef: HTMLDivElement | null = null;
+  let introTopLoadingBarRef: HTMLDivElement | null = null;
+  let introBottomBlockRef: HTMLDivElement | null = null;
+  let introBottomLoadingBarRef: HTMLDivElement | null = null;
 
-  //TODO UNIT TEST
+  let themeButtonRef: HTMLDivElement | null = null;
+  let nameRef: HTMLDivElement | null = null;
+  let surnameRef: HTMLDivElement | null = null;
+  let descriptionRef: HTMLDivElement | null = null;
 
-  //TODO RESPOSNIVE TABLET
-
-  //BUG CHROME BOTTOM BAR PINNING BEHAVIOUR
-
-  //INTRO ANIMATION
-
-  //Preloader Refs
-  let introTopBlockRef = useRef(null);
-  let introTopLoadingBarRef = useRef(null);
-  let introBottomBlockRef = useRef(null);
-  let introBottomLoadingBarRef = useRef(null);
-  //
-
-  //Top Fold Refs
-  let themeButtonRef = useRef(null);
-  let nameRef = useRef(null);
-  let surnameRef = useRef(null);
-  let descriptionRef = useRef(null);
-
-  let nameMobileRef = useRef(null);
-  let surnameMobileRef = useRef(null);
-  let descriptionMobileRef = useRef(null);
-  //
+  let nameMobileRef: HTMLDivElement | null = null;
+  let surnameMobileRef: HTMLDivElement | null = null;
+  let descriptionMobileRef: HTMLDivElement | null = null;
 
   useEffect(() => {
-    //Timeline Inits
     const introTl = gsap.timeline();
-
-    //Variables
     const initialLoadSecs = 3;
 
-    //Intro Timeline
     introTl
       //Preloader
       .to("body", { duration: 0, overflow: "hidden" }, "start")
@@ -167,20 +138,13 @@ export default function Home() {
       .to("body", { duration: 0, overflow: "visible" }, "stage05-=1.5")
 
       .play();
-    //
   }, []);
 
-  //
-
-  //CONTEXT COLOR THEME
   const { themeMode, toggleThemeHandler } = useThemeContext();
-  //
 
-  //SCROLL TO TOP ON PAGE REFRESH
   useEffect(() => {
     window.history.scrollRestoration = "manual";
   }, []);
-  //
 
   return (
     <>
@@ -211,9 +175,6 @@ export default function Home() {
           <ThemeButton
             themeButtonRefProp={(el) => {
               themeButtonRef = el;
-            }}
-            themeButtonMobileRefProp={(el) => {
-              themeButtonMobileRef = el;
             }}
             toggleClickProp={() => toggleThemeHandler()}
           />
@@ -247,4 +208,3 @@ export default function Home() {
     </>
   );
 }
-//

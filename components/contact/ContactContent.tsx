@@ -1,6 +1,12 @@
 import { FunctionComponent } from "react";
 
-const ContactContent: FunctionComponent<any> = ({
+type Props = {
+  clickHandler: () => void;
+  clipRef: (element: HTMLDivElement | null) => void;
+  clipConfirmRef: (element: HTMLDivElement | null) => void;
+};
+
+const ContactContent: FunctionComponent<Props> = ({
   clickHandler,
   clipRef,
   clipConfirmRef,
