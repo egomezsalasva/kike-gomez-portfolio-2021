@@ -9,7 +9,7 @@ const Contact = () => {
   let clipConfirmMobileRef: HTMLDivElement | null = null;
 
   const copyToClipboard = () => {
-    navigator.clipboard.writeText("egomezsalasva@gmail.com");
+    navigator.clipboard.writeText("dev@kikegomez.com");
   };
 
   return (
