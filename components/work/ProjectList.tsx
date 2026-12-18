@@ -15,6 +15,43 @@ const ProjectList: FunctionComponent<Props> = ({ listId }) => {
         title="21 Analytics"
         role="Development & Design"
       />
+      <Project pagePath="/work/tccr" title="TCCR" role="Development & Design" />
+      <Project
+        linkUrl="https://www.zurpaz.com/"
+        pagePath="/work/zurpaz"
+        title="Zurpaz"
+        role="Development & Design"
+      />
+      <Project
+        linkUrl="https://nedgestyle.com/"
+        pagePath="/work/nedge"
+        title="Nedge"
+        role="Development & Design"
+      />
+      <Project
+        linkUrl="https://www.fumestory.com/"
+        pagePath="/work/fumestory"
+        title="Fumestory"
+        role="Development & Design"
+      />
+      <Project
+        linkUrl="https://galleyorder.com/en/"
+        pagePath="/work/galley-order"
+        title="Galley Order"
+        role="Development & Design"
+      />
+      <Project
+        linkUrl="https://www.balazsi.com/"
+        pagePath="/work/balazsi-gallery"
+        title="Balazsi Gallery"
+        role="Development & Design"
+      />
+      <Project pagePath="/work/daw" title="DAW" role="Development & Design" />
+      <Project
+        pagePath="/work/transcriber"
+        title="Transcriber"
+        role="Development & Design"
+      />
       <Project
         linkUrl="https://www.beanreporter.com/"
         pagePath="/work/bean-reporter"

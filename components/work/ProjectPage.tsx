@@ -13,7 +13,7 @@ import {
 type Props = {
   title: string;
   role: string;
-  linkUrl: string;
+  linkUrl?: string;
   techStack: string[];
   children: ReactNode;
 };
@@ -140,14 +140,16 @@ const ProjectPage: FunctionComponent<Props> = ({
           <Container>
             <h1>{title}</h1>
             <div className="role">{role}</div>
-            <a
-              className="viewSiteBtn"
-              href={linkUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              View Site
-            </a>
+            {linkUrl ? (
+              <a
+                className="viewSiteBtn"
+                href={linkUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Site
+              </a>
+            ) : null}
             <div className="infoBlock">
               <div>
                 <h3>Tech Stack:</h3>

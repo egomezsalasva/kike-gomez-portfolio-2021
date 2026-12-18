@@ -2,7 +2,7 @@ import { FunctionComponent } from "react";
 import Link from "next/link";
 
 type Props = {
-  linkUrl: string;
+  linkUrl?: string;
   pagePath: string;
   title: string;
   role: "Development & Design" | "Development" | "Design";
@@ -21,14 +21,16 @@ const Project: FunctionComponent<Props> = ({
       </Link>
       <div className="workProjectText">
         {role}{" "}
-        <a
-          className="viewSiteBtn"
-          href={linkUrl}
-          target="_blank"
-          rel="noreferrer"
-        >
-          View Site
-        </a>
+        {linkUrl ? (
+          <a
+            className="viewSiteBtn"
+            href={linkUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            View Site
+          </a>
+        ) : null}
       </div>
     </div>
   );
