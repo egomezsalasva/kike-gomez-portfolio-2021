@@ -1,11 +1,15 @@
 import { FunctionComponent } from "react";
 import Link from "next/link";
 
+export type ProjectTag =
+  "Audio" | "Arts & Fashion" | "Business Ops" | "Finance & Compliance";
+
 type Props = {
   linkUrl?: string;
   pagePath: string;
   title: string;
   role: "Development & Design" | "Development" | "Design";
+  tags?: ProjectTag[];
 };
 
 const Project: FunctionComponent<Props> = ({
@@ -13,6 +17,7 @@ const Project: FunctionComponent<Props> = ({
   pagePath,
   title,
   role,
+  tags,
 }) => {
   return (
     <div className="workProject">
@@ -21,6 +26,9 @@ const Project: FunctionComponent<Props> = ({
       </Link>
       <div className="workProjectText">
         {role}{" "}
+        {tags?.length ? (
+          <div className="workProjectTags">{tags.join(" · ")}</div>
+        ) : null}
         {linkUrl ? (
           <a
             className="viewSiteBtn"

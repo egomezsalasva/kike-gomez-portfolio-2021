@@ -95,6 +95,9 @@ export const DesktopStyle = styled.div`
         letter-spacing: 0;
         text-align: right;
         line-height: 1;
+        .workProjectTags {
+          margin-top: 6px;
+        }
         .viewSiteBtn {
           display: block;
           font-weight: bold;
@@ -190,6 +193,9 @@ export const MobileStyle = styled.div`
         text-align: right;
         line-height: 1;
         padding-top: 8px;
+        .workProjectTags {
+          margin-top: 6px;
+        }
         .viewSiteBtn {
           display: block;
           font-weight: bold;
