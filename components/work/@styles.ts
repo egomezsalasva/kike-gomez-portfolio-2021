@@ -95,27 +95,11 @@ export const DesktopStyle = styled.div`
         letter-spacing: 0;
         text-align: right;
         line-height: 1;
-        .readMoreBtn {
+        .viewSiteBtn {
+          display: block;
           font-weight: bold;
           margin-top: 6px;
           cursor: pointer;
-        }
-      }
-      .infoBlock {
-        height: 0;
-        display: none;
-        text-align: left;
-        margin: 24px 0 48px 0;
-        .techStackTab {
-          display: inline-block;
-          padding: 8px 10px;
-          border: 1px solid rgba(242, 236, 232, 0.5);
-          box-shadow:
-            -5px -5px 10px #fffcfa,
-            5px 5px 10px #f2f2ed;
-          border-radius: 5px;
-          margin-right: 14px;
-          margin-bottom: 14px;
         }
       }
     }
@@ -206,6 +190,12 @@ export const MobileStyle = styled.div`
         text-align: right;
         line-height: 1;
         padding-top: 8px;
+        .viewSiteBtn {
+          display: block;
+          font-weight: bold;
+          margin-top: 6px;
+          cursor: pointer;
+        }
       }
     }
   }
