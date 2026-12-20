@@ -8,7 +8,7 @@ import {
 export const DesktopStyle = styled.div`
   display: flex;
   justify-content: space-between;
-  margin-top: 230px;
+  margin-top: 80px;
   @media (max-width: ${breakingPoints.mobile}) {
     display: none;
   }
@@ -113,7 +113,7 @@ export const MobileStyle = styled.div`
   display: flex;
   justify-content: space-between;
   width: 100vw;
-  margin-top: 112px;
+  margin-top: 48px;
   @media (min-width: 376px) {
     display: none;
   }

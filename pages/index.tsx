@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 import Preloader from "../components/preloader/Preloader";
 import ThemeButton from "../components/ThemeButton";
 import TopFold from "../components/TopFold";
+import Intro from "../components/Intro";
 import Work from "../components/work/Work";
 import Contact from "../components/contact/Contact";
 import { createGlobalStyle, ThemeProvider } from "styled-components";
@@ -199,6 +200,8 @@ export default function Home() {
               surnameMobileRef = el;
             }}
           />
+
+          <Intro />
 
           <Work />
 
