@@ -5,7 +5,7 @@ export default function AaronDormerPage() {
     <ProjectPage
       title="Aaron Dormer"
       role="Design"
-      linkUrl="https://www.behance.net/gallery/78665785/Aaron-Dormer-Film-Director-Website"
+      linkUrl="https://www.aarondormer.com/"
       techStack={["Sketch"]}
     >
       <p>

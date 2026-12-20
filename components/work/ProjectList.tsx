@@ -83,31 +83,17 @@ const ProjectList: FunctionComponent<Props> = ({ listId }) => {
         tags={["Arts & Fashion"]}
       />
       <Project
-        linkUrl="https://scrannyshouse.netlify.app/"
-        pagePath="/work/scrannys-house"
-        title="Scranny's House"
-        role="Development & Design"
-        tags={["Business Ops"]}
-      />
-      <Project
-        linkUrl="https://ajuar.netlify.app/"
-        pagePath="/work/ajuar"
-        title="Ajuar"
-        role="Development"
-        tags={["Arts & Fashion"]}
-      />
-      <Project
-        linkUrl="https://www.behance.net/gallery/78665785/Aaron-Dormer-Film-Director-Website"
+        linkUrl="https://www.aarondormer.com/"
         pagePath="/work/aaron-dormer"
         title="Aaron Dormer"
         role="Design"
         tags={["Arts & Fashion"]}
       />
       <Project
-        linkUrl="https://axelbalazsi.netlify.app/"
-        pagePath="/work/axel-balazsi"
-        title="Axel Balazsi"
-        role="Development & Design"
+        linkUrl="https://ajuar.netlify.app/"
+        pagePath="/work/ajuar"
+        title="Ajuar"
+        role="Development"
         tags={["Arts & Fashion"]}
       />
       <Project
