@@ -14,6 +14,8 @@ type Props = {
   title: string;
   role: string;
   linkUrl?: string;
+  imageSrc?: string;
+  company?: ReactNode;
   techStack: string[];
   children: ReactNode;
 };
@@ -31,22 +33,41 @@ const Wrapper = styled.div`
 `;
 
 const Shell = styled.div`
+  position: relative;
   width: 1240px;
   max-width: 100%;
   min-height: 100vh;
-  padding: 120px 0 80px;
+  padding: 170px 0 80px;
   color: ${(props) =>
     props.theme.mode === "light" ? brandingColors.dark : brandingColors.light};
   @media (max-width: ${breakingPoints.mobile}) {
     width: 100vw;
-    padding: 96px 24px 48px;
+    padding: 146px 24px 48px;
   }
 
   .backLink {
-    display: inline-block;
-    margin-bottom: 2rem;
+    position: absolute;
+    top: 38px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    height: 24px;
+    line-height: 1;
+    transform: translateY(1.25px);
+    gap: 0.4rem;
     font-family: ${brandingFonts.textRegular}, "Graphik", sans-serif;
     font-size: 1rem;
+    svg {
+      display: block;
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+    @media (max-width: ${breakingPoints.mobile}) {
+      top: 22px;
+      left: 24px;
+      transform: translateY(1px);
+    }
   }
 `;
 
@@ -72,11 +93,67 @@ const Container = styled.div`
     font-size: 1rem;
   }
 
+  .projectImage {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 1.5rem;
+    border-radius: 8px;
+    box-shadow: ${(props) =>
+      props.theme.mode === "light"
+        ? "0 12px 32px rgba(80, 64, 40, 0.18)"
+        : "0 0 28px rgba(244, 238, 224, 0.16)"};
+  }
+
+  .projectImageNarrow {
+    display: block;
+    width: 80%;
+    height: auto;
+    margin: 1.75rem auto;
+  }
+
+  .projectImageFigure {
+    width: 80%;
+    margin: 2rem auto;
+
+    .projectImageNarrow {
+      width: 100%;
+      margin: 0;
+    }
+
+    figcaption {
+      margin-top: 1.25rem;
+      font-family: "Graphik", sans-serif;
+      font-size: 0.875rem;
+      text-align: center;
+    }
+  }
+
+  .projectImagePair {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    width: 80%;
+    margin: 2rem auto;
+
+    .projectImageFigure {
+      width: calc((100% - 1.5rem) / 2);
+      margin: 0;
+    }
+  }
+
   .viewSiteBtn {
     display: inline-block;
-    margin-top: 0.75rem;
+    margin-top: 2.5rem;
     font-family: "Graphik", sans-serif;
     font-weight: bold;
+  }
+
+  .viewSiteBtnCentered {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .infoBlock {
@@ -91,6 +168,11 @@ const Container = styled.div`
       font-weight: 600;
     }
 
+    p {
+      text-wrap: pretty;
+    }
+
+    .company,
     .description {
       margin-top: 2.5rem;
     }
@@ -116,6 +198,8 @@ const ProjectPage: FunctionComponent<Props> = ({
   title,
   role,
   linkUrl,
+  imageSrc,
+  company,
   techStack,
   children,
 }) => {
@@ -135,14 +219,33 @@ const ProjectPage: FunctionComponent<Props> = ({
             toggleClickProp={() => toggleThemeHandler()}
           />
           <Link href="/" className="backLink">
+            <svg viewBox="0 0 14 14" aria-hidden="true">
+              <path
+                d="M8.5 2.5L4 7l4.5 4.5M4 7h8"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
             Back
           </Link>
           <Container>
             <h1>{title}</h1>
             <div className="role">{role}</div>
+            {imageSrc ? (
+              <img
+                className="projectImage"
+                src={imageSrc}
+                alt={`${title} preview`}
+              />
+            ) : null}
             {linkUrl ? (
               <a
-                className="viewSiteBtn"
+                className={
+                  imageSrc ? "viewSiteBtn viewSiteBtnCentered" : "viewSiteBtn"
+                }
                 href={linkUrl}
                 target="_blank"
                 rel="noreferrer"
@@ -161,6 +264,12 @@ const ProjectPage: FunctionComponent<Props> = ({
                   ))}
                 </div>
               </div>
+              {company ? (
+                <div className="company">
+                  <h3>Company:</h3>
+                  {company}
+                </div>
+              ) : null}
               <div className="description">
                 <h3>Description:</h3>
                 {children}
