@@ -12,6 +12,7 @@ import {
 
 type Props = {
   title: string;
+  titleNote?: string;
   role: string;
   linkUrl?: string;
   imageSrc?: string;
@@ -84,6 +85,13 @@ const Container = styled.div`
     line-height: 1;
     @media (max-width: ${breakingPoints.mobile}) {
       font-size: 2.5rem;
+    }
+
+    span {
+      margin-left: 0.5rem;
+      font-family: "MAZIUS REVIEW 20.09 Ex", serif;
+      font-size: 1.75rem;
+      line-height: 1.2;
     }
   }
 
@@ -196,6 +204,7 @@ const Container = styled.div`
 
 const ProjectPage: FunctionComponent<Props> = ({
   title,
+  titleNote,
   role,
   linkUrl,
   imageSrc,
@@ -232,7 +241,10 @@ const ProjectPage: FunctionComponent<Props> = ({
             Back
           </Link>
           <Container>
-            <h1>{title}</h1>
+            <h1>
+              {title}
+              {titleNote ? <span>{titleNote}</span> : null}
+            </h1>
             <div className="role">{role}</div>
             {imageSrc ? (
               <img

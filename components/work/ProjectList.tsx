@@ -17,6 +17,7 @@ const ProjectList: FunctionComponent<Props> = ({ listId }) => {
         tags={["Finance & Compliance"]}
       />
       <Project
+        linkUrl="https://crypto-compliance-reporter-one.vercel.app/"
         pagePath="/work/tccr"
         title="TCCR"
         role="Development & Design"
