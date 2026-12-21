@@ -129,6 +129,10 @@ const Container = styled.div`
       margin: 0;
     }
 
+    &.projectImageFigureSixty {
+      width: 60%;
+    }
+
     figcaption {
       margin-top: 1.25rem;
       font-family: "Graphik", sans-serif;
