@@ -12,6 +12,7 @@ import { createGlobalStyle, ThemeProvider } from "styled-components";
 import { breakingPoints } from "../styles/customStyles";
 import { brandingColors } from "../styles/customStyles";
 import { useThemeContext } from "../contexts/themeContext";
+import { hasCompletedInitialLoad } from "./_app";
 
 const GlobalStyle = createGlobalStyle`
     body {
@@ -45,7 +46,14 @@ export default function Home() {
   let surnameMobileRef: HTMLDivElement | null = null;
   let descriptionMobileRef: HTMLDivElement | null = null;
 
+  const showPreloaderRef = useRef(!hasCompletedInitialLoad);
+  const showPreloader = showPreloaderRef.current;
+
   useEffect(() => {
+    if (!showPreloader) {
+      return;
+    }
+
     const introTl = gsap.timeline();
     const initialLoadSecs = 3;
 
@@ -139,7 +147,7 @@ export default function Home() {
       .to("body", { duration: 0, overflow: "visible" }, "stage05-=1.5")
 
       .play();
-  }, []);
+  }, [showPreloader]);
 
   const { themeMode, toggleThemeHandler } = useThemeContext();
 
@@ -157,20 +165,22 @@ export default function Home() {
 
         <GlobalStyle />
 
-        <Preloader
-          introTopBlockRefProp={(el) => {
-            introTopBlockRef = el;
-          }}
-          introTopLoadingBarRefProp={(el) => {
-            introTopLoadingBarRef = el;
-          }}
-          introBottomBlockRefProp={(el) => {
-            introBottomBlockRef = el;
-          }}
-          introBottomLoadingBarRefProp={(el) => {
-            introBottomLoadingBarRef = el;
-          }}
-        />
+        {showPreloader ? (
+          <Preloader
+            introTopBlockRefProp={(el) => {
+              introTopBlockRef = el;
+            }}
+            introTopLoadingBarRefProp={(el) => {
+              introTopLoadingBarRef = el;
+            }}
+            introBottomBlockRefProp={(el) => {
+              introBottomBlockRef = el;
+            }}
+            introBottomLoadingBarRefProp={(el) => {
+              introBottomLoadingBarRef = el;
+            }}
+          />
+        ) : null}
 
         <Container>
           <ThemeButton
