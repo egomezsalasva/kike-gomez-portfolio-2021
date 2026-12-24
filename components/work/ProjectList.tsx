@@ -30,16 +30,16 @@ const ProjectList: FunctionComponent<Props> = ({ listId }) => {
         role="Development & Design"
       />
       <Project
-        linkUrl="https://nedgestyle.com/"
-        pagePath="/work/nedge"
-        title="Nedge"
+        linkUrl="https://www.fumestory.com/"
+        pagePath="/work/fumestory"
+        title="Fumestory"
         role="Development & Design"
         tags={["Arts & Fashion"]}
       />
       <Project
-        linkUrl="https://www.fumestory.com/"
-        pagePath="/work/fumestory"
-        title="Fumestory"
+        linkUrl="https://nedgestyle.com/"
+        pagePath="/work/nedge"
+        title="Nedge"
         role="Development & Design"
         tags={["Arts & Fashion"]}
       />

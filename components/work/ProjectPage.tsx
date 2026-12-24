@@ -141,16 +141,40 @@ const Container = styled.div`
     }
   }
 
-  .projectImagePair {
+  .projectImagePair,
+  .projectImageTriple {
     display: flex;
     justify-content: center;
     gap: 1.5rem;
     width: 80%;
     margin: 2rem auto;
+    .projectImageFigure {
+      margin: 0;
+    }
+  }
 
+  .projectImagePair {
     .projectImageFigure {
       width: calc((100% - 1.5rem) / 2);
+    }
+  }
+
+  .projectImageTriple {
+    .projectImageFigure {
+      width: calc((100% - 1.5rem) / 3);
+    }
+  }
+
+  .projectImageSquare {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    width: 80%;
+    margin: 2rem auto;
+
+    .projectImageFigure {
       margin: 0;
+      width: 100%;
     }
   }
 
