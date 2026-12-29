@@ -43,13 +43,13 @@ const ProjectList: FunctionComponent<Props> = ({ listId }) => {
         role="Development & Design"
         tags={["Arts & Fashion"]}
       />
-      <Project
+      {/* <Project
         linkUrl="https://galleyorder.com/en/"
         pagePath="/work/galley-order"
         title="Galley Order"
         role="Development & Design"
         tags={["Business Ops"]}
-      />
+      /> */}
       <Project
         linkUrl="https://www.balazsi.com/"
         pagePath="/work/balazsi-gallery"
@@ -89,13 +89,13 @@ const ProjectList: FunctionComponent<Props> = ({ listId }) => {
         role="Design"
         tags={["Arts & Fashion"]}
       />
-      <Project
+      {/* <Project
         linkUrl="https://ajuar.netlify.app/"
         pagePath="/work/ajuar"
         title="Ajuar"
         role="Development"
         tags={["Arts & Fashion"]}
-      />
+      /> */}
       <Project
         linkUrl="https://unikomodels.com/"
         pagePath="/work/uniko"
