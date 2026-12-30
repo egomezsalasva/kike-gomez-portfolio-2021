@@ -1,4 +1,7 @@
 import ProjectPage from "../../components/work/ProjectPage";
+import ProjectFigure, {
+  ProjectImageGroup,
+} from "../../components/work/ProjectFigure";
 
 export default function NedgePage() {
   return (
@@ -41,22 +44,16 @@ export default function NedgePage() {
         were each given an access code so they could fill out the form and
         submit the outfits they wanted to feature.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/nedge/nedge-access-code.webp"
-          alt="Access Code"
-        />
-        <figcaption>Access Code</figcaption>
-      </figure>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/nedge/nedge-feature-form.webp"
-          alt="Feature Form"
-        />
-        <figcaption>Feature Form</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/nedge/nedge-access-code.webp"
+        alt="Access Code"
+        caption="Access Code"
+      />
+      <ProjectFigure
+        src="/works/nedge/nedge-feature-form.webp"
+        alt="Feature Form"
+        caption="Feature Form"
+      />
       <p>
         Form submissions were received through Nodemailer. An internal tool was
         then built to manage submissions without exposing database editing
@@ -71,32 +68,23 @@ export default function NedgePage() {
         created so the stylist could review the result. Once they were happy
         with it, the page went live.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/nedge/nedge-latest-shoots.webp"
-          alt="Latest Shoots"
+      <ProjectFigure
+        src="/works/nedge/nedge-latest-shoots.webp"
+        alt="Latest Shoots"
+        caption="Latest Shoots"
+      />
+      <ProjectImageGroup layout="pair">
+        <ProjectFigure
+          src="/works/nedge/nedge-details.webp"
+          alt="Details"
+          caption="Details"
         />
-        <figcaption>Latest Shoots</figcaption>
-      </figure>
-      <div className="projectImagePair">
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/nedge/nedge-details.webp"
-            alt="Details"
-          />
-          <figcaption>Details</figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/nedge/nedge-details-list.webp"
-            alt="Details List"
-          />
-          <figcaption>Details List</figcaption>
-        </figure>
-      </div>
+        <ProjectFigure
+          src="/works/nedge/nedge-details-list.webp"
+          alt="Details List"
+          caption="Details List"
+        />
+      </ProjectImageGroup>
       <p>
         Once stylist outfits are live, users can explore, filter and save
         outfits by category or brand. Future plans include adding virtual try-on
@@ -104,24 +92,16 @@ export default function NedgePage() {
         items on the platform. This gives them a place to get inspired as well
         as experiment with different styles and outfits.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/nedge/nedge-styles.webp"
-          alt="Styles filter"
-        />
-        <figcaption>Styles filter</figcaption>
-      </figure>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/nedge/nedge-brands.webp"
-          alt="Brands filter"
-        />
-        <figcaption>
-          Brands filter to show shoots including certain brands
-        </figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/nedge/nedge-styles.webp"
+        alt="Styles filter"
+        caption="Styles filter"
+      />
+      <ProjectFigure
+        src="/works/nedge/nedge-brands.webp"
+        alt="Brands filter"
+        caption="Brands filter to show shoots including certain brands"
+      />
       <p>
         Once enough users exist, the idea is to get affiliate links with brands
         so users can purchase directly from the platform. Another way is to do

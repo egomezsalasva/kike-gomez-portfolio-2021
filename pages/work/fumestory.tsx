@@ -1,4 +1,7 @@
 import ProjectPage from "../../components/work/ProjectPage";
+import ProjectFigure, {
+  ProjectImageGroup,
+} from "../../components/work/ProjectFigure";
 
 export default function FumestoryPage() {
   return (
@@ -11,8 +14,9 @@ export default function FumestoryPage() {
         <p>
           Fumestory is a workspace for perfumers. It helps them organize
           materials and formulas. It also tracks inventory, runs compliance
-          checks, and includes tools for learning and training. It's built to
-          cover all the daily process of a perfumer from research to production.
+          checks, and includes tools for learning and training. It&apos;s built
+          to cover all the daily process of a perfumer from research to
+          production.
         </p>
       }
       techStack={[
@@ -65,30 +69,21 @@ export default function FumestoryPage() {
         data. It then uses zod to map the data shema to the form.
       </p>
       <div>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-ai.webp"
-            alt="AI Agent"
-          />
-          <figcaption>AI Agent</figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-curated-list.webp"
-            alt="Curated List"
-          />
-          <figcaption>Curated List</figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-manual.webp"
-            alt="Manual Add"
-          />
-          <figcaption>Manual Add</figcaption>
-        </figure>
+        <ProjectFigure
+          src="/works/fumestory/fumestory-ai.webp"
+          alt="AI Agent"
+          caption="AI Agent"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-curated-list.webp"
+          alt="Curated List"
+          caption="Curated List"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-manual.webp"
+          alt="Manual Add"
+          caption="Manual Add"
+        />
       </div>
       <p>
         Another part that needed some special attention was the formula creation
@@ -100,16 +95,11 @@ export default function FumestoryPage() {
         sample formula to a 100g one. A UI also had to be built to make mods and
         easily see the differences between one mod and a previous one.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/fumestory/fumestory-formula.webp"
-          alt="Formula Creation"
-        />
-        <figcaption>
-          Mod formula form with grams, percentages and diffing between formulas.
-        </figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/fumestory/fumestory-formula.webp"
+        alt="Formula Creation"
+        caption="Mod formula form with grams, percentages and diffing between formulas."
+      />
       <p>
         An agent was also built for both composition creation and mods. The
         composition agent helps you polish the brief and comes up with a
@@ -124,34 +114,23 @@ export default function FumestoryPage() {
         user, reduces token spending and fetches the essential data needed to
         yield a good answer.
       </p>
-      <div className="projectImageTriple">
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-mod-ai-1.webp"
-            alt="Mods"
-          />
-          <figcaption>Mod Agent pick the referance formula</figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-mod-ai-2.webp"
-            alt="Mods"
-          />
-          <figcaption>
-            After prompting what you want to modify, pick how to modify it
-          </figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-mod-ai-3.webp"
-            alt="Mods"
-          />
-          <figcaption>Review result and add or ask for more changes</figcaption>
-        </figure>
-      </div>
+      <ProjectImageGroup layout="triple">
+        <ProjectFigure
+          src="/works/fumestory/fumestory-mod-ai-1.webp"
+          alt="Mods"
+          caption="Mod Agent pick the referance formula"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-mod-ai-2.webp"
+          alt="Mods"
+          caption="After prompting what you want to modify, pick how to modify it"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-mod-ai-3.webp"
+          alt="Mods"
+          caption="Review result and add or ask for more changes"
+        />
+      </ProjectImageGroup>
       <p>
         Since different perfumers have different needs and workflows, Fumestory
         starts minimal and then perfumers build it up to their needs in the
@@ -159,17 +138,11 @@ export default function FumestoryPage() {
         challenges because some features depend on others so I had to build the
         logic around that.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/fumestory/fumestory-settings.webp"
-          alt="Settings"
-        />
-        <figcaption>
-          Settings. Show aggregated notes depends on Guest Feedback being
-          enabled.
-        </figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/fumestory/fumestory-settings.webp"
+        alt="Settings"
+        caption="Settings. Show aggregated notes depends on Guest Feedback being enabled."
+      />
       <p>
         Building formulas and making dilutions is only part of the process of a
         perfumer. Equally important is researching and learning the materials
@@ -181,45 +154,28 @@ export default function FumestoryPage() {
         which materials you are good at identifying and which ones you need to
         train on.
       </p>
-      <div className="projectImageSquare">
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-academy.webp"
-            alt="Academy Overview"
-          />
-          <figcaption>
-            Academy track progress increases difficulty and different scent
-            categories get unlocked
-          </figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-academy-2.webp"
-            alt="Academy Card Picked"
-          />
-          <figcaption>
-            Card picked and notes to remember are displayed
-          </figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-academy-3.webp"
-            alt="Academy Card Board"
-          />
-          <figcaption>Card board to pick a random card</figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/fumestory/fumestory-academy-4.webp"
-            alt="Academy Quiz"
-          />
-          <figcaption>Quiz to test the notes you have learned</figcaption>
-        </figure>
-      </div>
+      <ProjectImageGroup layout="square">
+        <ProjectFigure
+          src="/works/fumestory/fumestory-academy.webp"
+          alt="Academy Overview"
+          caption="Academy track progress increases difficulty and different scent categories get unlocked"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-academy-2.webp"
+          alt="Academy Card Picked"
+          caption="Card picked and notes to remember are displayed"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-academy-3.webp"
+          alt="Academy Card Board"
+          caption="Card board to pick a random card"
+        />
+        <ProjectFigure
+          src="/works/fumestory/fumestory-academy-4.webp"
+          alt="Academy Quiz"
+          caption="Quiz to test the notes you have learned"
+        />
+      </ProjectImageGroup>
       <p>
         I am not a fan of subscritions and since a lot of perfumers are
         hobbyists or starting out I wanted to app to be based on usage. You have
@@ -236,14 +192,11 @@ export default function FumestoryPage() {
         Fumestory is usage based so I had to find a way to somehow track usage
         without having access to the database.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/fumestory/fumestory-desktop.webp"
-          alt="Desktop App"
-        />
-        <figcaption>Desktop app for offline use</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/fumestory/fumestory-desktop.webp"
+        alt="Desktop App"
+        caption="Desktop app for offline use"
+      />
     </ProjectPage>
   );
 }

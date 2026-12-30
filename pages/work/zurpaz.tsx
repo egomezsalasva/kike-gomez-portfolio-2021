@@ -1,4 +1,5 @@
 import ProjectPage from "../../components/work/ProjectPage";
+import ProjectFigure from "../../components/work/ProjectFigure";
 
 export default function ZurpazPage() {
   return (
@@ -51,14 +52,11 @@ export default function ZurpazPage() {
         OpenRouter charges a fee. I call each engine through its own API search
         so the answers stay closer to what users will receive.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-visibility.webp"
-          alt="Brand Visibility"
-        />
-        <figcaption>Brand Visibility</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-visibility.webp"
+        alt="Brand Visibility"
+        caption="Brand Visibility"
+      />
       <p>
         Another great suggestion by the COO was to be able to track less often.
         For our particular needs a weekly run was enough so I added the option
@@ -69,30 +67,22 @@ export default function ZurpazPage() {
         overview of how the changes they are making are affecting their
         visibility.
       </p>
-      <figure className="projectImageFigure projectImageFigureSixty">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-schedule.png"
-          alt="Run schedule options with the price for the number of active prompts in that given account (8 prompts)"
-        />
-        <figcaption>
-          Run schedule options with the price for the number of active prompts
-          in that given account (8 prompts).
-        </figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-schedule.png"
+        alt="Run schedule options with the price for the number of active prompts in that given account (8 prompts)"
+        caption="Run schedule options with the price for the number of active prompts in that given account (8 prompts)."
+        size="sixty"
+      />
       <p>
         I decided to make the tool public and added organizations with multiple
         users through Clerk. It is currently invite-only while it&apos;s on the
         beta phase.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-multiuser.webp"
-          alt="Multi-user organization"
-        />
-        <figcaption>Multi-user organization</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-multiuser.webp"
+        alt="Multi-user organization"
+        caption="Multi-user organization"
+      />
       <p>
         Since runs cost tokens and I did not want a subscription I decided to
         make the product usage-based. This was the most complex part of building
@@ -100,14 +90,11 @@ export default function ZurpazPage() {
         tracked. Funds also need to stay secure if the database is breached so I
         built a ledger connected to Stripe.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-usage.webp"
-          alt="Usage"
-        />
-        <figcaption>Usage</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-usage.webp"
+        alt="Usage"
+        caption="Usage"
+      />
       <p>
         I also implemented some extra AI functionality like creating an action
         plan that checks the company&apos;s website and information like which
@@ -115,28 +102,22 @@ export default function ZurpazPage() {
         ways to improve. I also added a feature that suggests prompts to track
         based on the company&apos;s products and brand.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-action-plan.webp"
-          alt="Action Plan"
-        />
-        <figcaption>Action Plan</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-action-plan.webp"
+        alt="Action Plan"
+        caption="Action Plan"
+      />
       <p>
         The COO asked me to track how well certain changes we have made are
         affecting visibility so I also built a feature that helps pinpoint when
         a change was made and which prompts it should improve. It then gives the
         before and after metrics to see how much impact it had.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-events.webp"
-          alt="Events"
-        />
-        <figcaption>Events</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-events.webp"
+        alt="Events"
+        caption="Events"
+      />
       <p>
         I did the background jobs initially with Vercel scheduled jobs but it
         wasn&apos;t robust enough so I migrated them to Inngest. I spent the
@@ -153,14 +134,11 @@ export default function ZurpazPage() {
         Fly.io then moved to Turso to keep costs down after the free trial. At
         that stage Fly.io was adding unnecessary complexity and cost.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/zurpaz/zurpaz-leads.webp"
-          alt="Zurpaz Leads Internal Tool"
-        />
-        <figcaption>Zurpaz Leads Internal Tool</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/zurpaz/zurpaz-leads.webp"
+        alt="Zurpaz Leads Internal Tool"
+        caption="Zurpaz Leads Internal Tool"
+      />
     </ProjectPage>
   );
 }

@@ -1,4 +1,5 @@
 import ProjectPage from "../../components/work/ProjectPage";
+import ProjectFigure from "../../components/work/ProjectFigure";
 
 export default function TccrPage() {
   return (
@@ -36,14 +37,11 @@ export default function TccrPage() {
         relevant of not with enough confidence. I also used it to categorize the
         relevant data by topic and by country.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/tccr/tccr-news.webp"
-          alt="News page"
-        />
-        <figcaption>News page</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/tccr/tccr-news.webp"
+        alt="News page"
+        caption="News page"
+      />
       <p>
         Once the parameters were defined and the filtering decision model was
         implemented, I made a background job that runs and scrapes for new

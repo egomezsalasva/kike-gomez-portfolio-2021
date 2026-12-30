@@ -1,4 +1,7 @@
 import ProjectPage from "../../components/work/ProjectPage";
+import ProjectFigure, {
+  ProjectImageGroup,
+} from "../../components/work/ProjectFigure";
 
 export default function TwentyOneAnalyticsPage() {
   return (
@@ -72,14 +75,11 @@ export default function TwentyOneAnalyticsPage() {
         Email.js and SendGrid for the website forms, then replaced them with
         HubSpot so submissions go into the CRM.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/21-analytics/21-cms.webp"
-          alt="21 Analytics CMS"
-        />
-        <figcaption>Payload CMS</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/21-analytics/21-cms.webp"
+        alt="21 Analytics CMS"
+        caption="Payload CMS"
+      />
       <p>
         For analytics we started with Plausible since it didn&apos;t use any
         cookies and kept in line with the company&apos;s privacy values. We
@@ -100,24 +100,18 @@ export default function TwentyOneAnalyticsPage() {
         worked in Rust to improve the test data in our main products API
         playground.
       </p>
-      <div className="projectImagePair">
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/21-analytics/21-encoder-decoder.webp"
-            alt="Travel address encoder/decoder"
-          />
-          <figcaption>Travel address encoder/decoder</figcaption>
-        </figure>
-        <figure className="projectImageFigure">
-          <img
-            className="projectImage projectImageNarrow"
-            src="/works/21-analytics/21-random-lei.webp"
-            alt="LEI Generator"
-          />
-          <figcaption>LEI Generator</figcaption>
-        </figure>
-      </div>
+      <ProjectImageGroup layout="pair">
+        <ProjectFigure
+          src="/works/21-analytics/21-encoder-decoder.webp"
+          alt="Travel address encoder/decoder"
+          caption="Travel address encoder/decoder"
+        />
+        <ProjectFigure
+          src="/works/21-analytics/21-random-lei.webp"
+          alt="LEI Generator"
+          caption="LEI Generator"
+        />
+      </ProjectImageGroup>
       <p>
         Our docs also used a framework which uses Rust under the hood. Our docs
         use MdBooks which is a static site generator that uses markdown files. I
@@ -125,14 +119,11 @@ export default function TwentyOneAnalyticsPage() {
         maintenance in collaboration with the developers working on the main
         product.
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/21-analytics/21-docs.webp"
-          alt="21 Analytics Docs"
-        />
-        <figcaption>21 Travel Rule Documentation</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/21-analytics/21-docs.webp"
+        alt="21 Analytics Docs"
+        caption="21 Travel Rule Documentation"
+      />
       <p>
         Another feature I worked on was the signature proof with Metamask. This
         was done for the main product and allowed for users to automate message

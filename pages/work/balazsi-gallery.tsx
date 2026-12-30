@@ -1,4 +1,5 @@
 import ProjectPage from "../../components/work/ProjectPage";
+import ProjectFigure from "../../components/work/ProjectFigure";
 
 export default function BalazsiGalleryPage() {
   return (
@@ -36,42 +37,30 @@ export default function BalazsiGalleryPage() {
         then logic would be used to see when they where solo exhibitions, group
         exhibitios, upcoming events, current, archived and more.{" "}
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/balazsi-gallery/balazsi-gallery-exhibitions.webp"
-          alt="Exhibitions"
-        />
-        <figcaption>Exhibitions</figcaption>
-      </figure>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/balazsi-gallery/balazsi-gallery-artists.webp"
-          alt="Artists"
-        />
-        <figcaption>Artists</figcaption>
-      </figure>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/balazsi-gallery/balazsi-gallery-works.webp"
-          alt="Works"
-        />
-        <figcaption>Works</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/balazsi-gallery/balazsi-gallery-exhibitions.webp"
+        alt="Exhibitions"
+        caption="Exhibitions"
+      />
+      <ProjectFigure
+        src="/works/balazsi-gallery/balazsi-gallery-artists.webp"
+        alt="Artists"
+        caption="Artists"
+      />
+      <ProjectFigure
+        src="/works/balazsi-gallery/balazsi-gallery-works.webp"
+        alt="Works"
+        caption="Works"
+      />
       <p>
         We also added a shop section which is managed from the CMS too and uses
         Stripe
       </p>
-      <figure className="projectImageFigure">
-        <img
-          className="projectImage projectImageNarrow"
-          src="/works/balazsi-gallery/balazsi-gallery-collect.webp"
-          alt="Collect"
-        />
-        <figcaption>Collect</figcaption>
-      </figure>
+      <ProjectFigure
+        src="/works/balazsi-gallery/balazsi-gallery-collect.webp"
+        alt="Collect"
+        caption="Collect"
+      />
     </ProjectPage>
   );
 }
